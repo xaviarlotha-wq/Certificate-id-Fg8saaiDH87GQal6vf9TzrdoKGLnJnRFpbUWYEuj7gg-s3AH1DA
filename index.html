@@ -567,11 +567,18 @@ setTimeout(hideLoader, 2000);
 
 <!-- ================= CONTENT ================= -->
 <div class="container">
-<table class="data-table" id="recordTable" aria-live="polite">
-<tbody id="recordTableBody">
-<tr><td>Loading record...</td><td>Please wait</td></tr>
-</tbody>
-</table>
+<table class="data-table">
+<tr><td>Registration Number</td><td>11985/37</td></tr>
+<tr><td>Name</td><td> SHAHIDA ATIULLAH MANSURI / શાહીદા અતીઉલ્લાહ મન્સૂરી </td></tr>
+<tr><td>Gender</td><td>Female</td></tr>
+<tr><td>Date of Birth</td><td> 10-12-2003 </td></tr>
+<tr><td>Name of Mother</td><td> SALMA ATIULLAH MANSURI / સલમા અતીઉલ્લાહ મન્સૂરી </td></tr>
+<tr><td>Name of Father</td><td> ATIULLAH MANSURI / અતીઉલ્લાહ મન્સૂરી </td></tr>
+<tr><td>Place of Birth</td><td>SIR TAKHTASINHJI HOSPITAL, ZONE -1, BHAVNAGAR MUNICIPAL CORPORATION, BHAVNAGAR, BHAVNAGAR, GUJARAT / સર તખ્તસિંહજી
+હોસ્પિટલ, ઝોન - ૧, ભાવનગર મહાનગરપાલિકા, ભાવનગર, ભાવનગર, ગુજરાત </td></tr>
+<tr><td>Registration Date</td><td> 29-12-2003 </td></tr>
+<tr><td>Registration Unit Name</td><td> ZONE -1, BHAVNAGAR MUNICIPAL CORPORATION /સાવરકુંડલા નગરપાલિકા</td></tr>
+<tr><td>Registration Unit Code</td><td>90352</td></tr></table>
 </div>
 
 <!-- ================= FOOTER ================= -->
@@ -657,82 +664,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
-
-
-<script>
-/*
-  REUSABLE RECORD DATA
-  Add each new record below using its registration number as the key.
-  Example URL: index.html?id=1243
-
-  IMPORTANT: This client-side example is suitable only for non-sensitive/demo data.
-  Anyone can inspect records stored in this HTML file. Use a server/database with
-  access controls for private or official personal information.
-*/
-const records = {
-  "1243": [
-    ["Registration Number", "1243"],
-    ["Name", "AJAY DILIPBHAI PARMAR / અજય દિલીપભાઇ પરમાર"],
-    ["Gender", "Male"],
-    ["Date of Birth", "21-07-2018"],
-    ["Name of Mother", "MADHIBEN DILIPBHAI PARMAR / મધીબેન દિલીપભાઇ પરમાર"],
-    ["Name of Father", "DILIPBHAI SHAMBHUBHAI PARMAR / દિલીપભાઇ શંભુભાઈ પરમાર"],
-    ["Place of Birth", "K.K.HOSPITAL, SAVARKUNDLA, SAVARKUNDLA, SAVARKUNDLA, AMRELI, GUJARAT / કે.કે. હોસ્પિટલ, સાવરકુંડલા, સાવરકુંડલા, સાવરકુંડલા, અમરેલી, ગુજરાત"],
-    ["Registration Date", "02-08-2018"],
-    ["Registration Unit Name", "Savarkundla Municipality / સાવરકુંડલા નગરપાલિકા"],
-    ["Registration Unit Code", "90352"]
-  ]
-
-  /*
-  Add another record by copying this pattern and replacing the example values:
-  ,
-  "1244": [
-    ["Registration Number", "1244"],
-    ["Name", "Enter name"],
-    ["Gender", "Enter gender"],
-    ["Date of Birth", "DD-MM-YYYY"],
-    ["Name of Mother", "Enter mother's name"],
-    ["Name of Father", "Enter father's name"],
-    ["Place of Birth", "Enter place of birth"],
-    ["Registration Date", "DD-MM-YYYY"],
-    ["Registration Unit Name", "Enter registration unit"],
-    ["Registration Unit Code", "Enter code"]
-  ]
-  */
-};
-
-function renderRecord() {
-  const tableBody = document.getElementById("recordTableBody");
-  const params = new URLSearchParams(window.location.search);
-  const requestedId = (params.get("id") || "1243").trim();
-  const record = records[requestedId];
-
-  tableBody.replaceChildren();
-
-  if (!record) {
-    const row = document.createElement("tr");
-    const cell = document.createElement("td");
-    cell.colSpan = 2;
-    cell.textContent = "No record found for ID: " + requestedId;
-    cell.style.textAlign = "center";
-    row.appendChild(cell);
-    tableBody.appendChild(row);
-    return;
-  }
-
-  record.forEach(([label, value]) => {
-    const row = document.createElement("tr");
-    const labelCell = document.createElement("td");
-    const valueCell = document.createElement("td");
-    labelCell.textContent = label;
-    valueCell.textContent = value;
-    row.append(labelCell, valueCell);
-    tableBody.appendChild(row);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", renderRecord);
-</script>
 
 </body>
 </html>
