@@ -160,26 +160,31 @@ body{
 
 
 /* ---------- TABLE ---------- */
+
 .data-table{
     width:100%;
+    max-width:100%;
+    table-layout:fixed;
     border-collapse:collapse;
-    font-size:14px;                 /* ✔ exact like original */
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-size:14px;
+    font-family:"Segoe UI", Arial, sans-serif;
     color:#000;
 }
 
 .data-table td{
     border:1px solid #d9dee3;
-    padding:10px 12px;              /* ✔ tighter rows */
+    padding:10px 12px;
     vertical-align:middle;
-    font-weight:400;                /* ✔ remove bold */
-	 letter-spacing:0.1px;
+    font-weight:400;
+    letter-spacing:0.1px;
     line-height:1.35;
+    overflow-wrap:anywhere;
+    white-space:normal;
 }
 
 .data-table td:first-child{
-    width:20%;
-    background:#ffffff;
+    width:22%;
+    background:#fff;
 }
 
 /* ================= FOOTER ================= */
@@ -574,11 +579,11 @@ setTimeout(hideLoader, 2000);
 <tr><td>Date of Birth</td><td> 10-12-2003 </td></tr>
 <tr><td>Name of Mother</td><td> SALMA ATIULLAH MANSURI / સલમા અતીઉલ્લાહ મન્સૂરી </td></tr>
 <tr><td>Name of Father</td><td> ATIULLAH MANSURI / અતીઉલ્લાહ મન્સૂરી </td></tr>
-<tr><td>Place of Birth</td><td>SIR TAKHTASINHJI HOSPITAL, ZONE -1, BHAVNAGAR MUNICIPAL CORPORATION, BHAVNAGAR, BHAVNAGAR, GUJARAT / સર તખ્તસિંહજી
-હોસ્પિટલ, ઝોન - ૧, ભાવનગર મહાનગરપાલિકા, ભાવનગર, ભાવનગર, ગુજરાત </td></tr>
+<tr><td>Place of Birth</td><td>SIR TAKHTASINHJI HOSPITAL, ZONE -1, BHAVNAGAR MUNICIPAL<br> CORPORATION, BHAVNAGAR, BHAVNAGAR, GUJARAT / <br>સર તખ્તસિંહજી
+હોસ્પિટલ, ઝોન - ૧, <br>ભાવનગર મહાનગરપાલિકા, ભાવનગર, ભાવનગર, ગુજરાત </td></tr>
 <tr><td>Registration Date</td><td> 29-12-2003 </td></tr>
-<tr><td>Registration Unit Name</td><td> ZONE -1, BHAVNAGAR MUNICIPAL CORPORATION /સાવરકુંડલા નગરપાલિકા</td></tr>
-<tr><td>Registration Unit Code</td><td>90352</td></tr></table>
+<tr><td>Registration Unit Name</td><td> ZONE -1, BHAVNAGAR MUNICIPAL CORPORATION / ઝોન - ૧, ભાવનગર મહાનગરપાલિકા </td></tr>
+<tr><td>Registration Unit Code</td><td>90002</td></tr></table>
 </div>
 
 <!-- ================= FOOTER ================= -->
