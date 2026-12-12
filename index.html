@@ -267,66 +267,34 @@ body{
 
 /* ================= Mobile View ================= */
 
+
 @media (max-width:768px){
 
-    /* Hide center emblem */
-    .crs-center{
-        display:block;
-    }
-
-    /* Hide A-, A, A+ and desktop login */
-    .tool,
-    .login{
-        display:none;
-    }
-
-    /* Compact header */
-    .crs-top{
-        height:58px;
-        padding:0 10px;
-    }
-	.container{
-        margin:20px 12px 15px;   /* 👈 side gap */
-        padding:30px;           /* 👈 inner space */
+    .container{
+        width:auto;
+        max-width:none;
+        margin:20px 12px 15px;
+        padding:12px;
         border-radius:4px;
+        overflow:hidden;
     }
 
-    /* Mobile icons */
-    .mobile-icon{
-        display:inline-flex;
-        align-items:center;
-        justify-content:center;
-        width:34px;
-        height:34px;
-        border-radius:50%;
-        background:#1f4e79;
-        color:#fff;
-        font-size:16px;
-        cursor:pointer;
+    .data-table{
+        width:100%;
+        table-layout:fixed;
+        font-size:12px;
     }
 
-    .crs-right{
-        gap:8px;
+    .data-table td{
+        padding:8px 6px;
+        overflow-wrap:anywhere;
     }
-.crs-menu{
-        display:none !important;
-}
-.desktop-logo{
-        display:none;
-    }
-.azadi-logo{
-        display:block;}
 
-    .mobile-logo{
-        display:block;
-        height:60px;
-    }
-	.container{
-        margin:20px 12px 15px;   /* 👈 side gap */
-        padding:30px;           /* 👈 inner space */
-        border-radius:4px;
+    .data-table td:first-child{
+        width:30%;
     }
 }
+
 
 /* ================= PAGE LOADER ================= */
 #page-loader{
